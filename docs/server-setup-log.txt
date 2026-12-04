@@ -1,4 +1,5 @@
-24.11.2026 Gérard Treptow
+# AUTHOR: Gérard Treptow
+# Date: 2026.11.30
 - four groups created: engineering, marketing, operations, admins
 - twelve users created: alice, bob, carol, dave, emma, frank, grace, henry, iris, jack, kate, leo
 - assigned users to their groups:

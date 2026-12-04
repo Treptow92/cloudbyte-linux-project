@@ -1,6 +1,6 @@
 CloudByte differences log: local VM vs EC2 deployment
-Author: <your name>
-Drafted: <date>
+Author: Gérard Treptow
+Drafted: 2026-11-30
 
 1. DEFAULT USER
 
